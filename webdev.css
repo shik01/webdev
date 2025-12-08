@@ -3,3 +3,58 @@ header {
     font-size: 200px;
     color: rgb(146, 4, 177);
 }
+
+nav {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 0, 0, 0.83);
+    height: 50px;
+    width: 100%;
+    z-index: 1;
+}
+
+nav a {
+    display: inline-block;
+    justify-content: center;
+    color: white;
+    padding: 10px 15px;
+    transition: background 1s ease;
+    border-radius: 70px;
+}
+
+nav a:hover {
+    background-color: white;
+    border-radius: 70px;
+}
+nav a.about-link:hover {
+    color: transparent;
+    border-radius: 70px;
+    background-image: url(https://yourstruggle.org/wp-content/uploads/2023/09/identity_questionned-1568x882.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+}   
+
+nav a.hobbies-link:hover {
+    color: transparent;
+    border-radius: 70px;
+    background-image: url(https://www.windowsak.sk/wp-content/uploads/2020/11/Logitech-G-PRO-X-SUPERLIGHT-4.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+}   
+
+nav a.interests-link:hover {
+    color: transparent;
+    border-radius: 70px;
+    background-image: url(https://images.wallpapersden.com/image/download/valorant-logo-art_71986_5120x2880.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+}   
+
